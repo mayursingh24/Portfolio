@@ -181,7 +181,7 @@ The portfolio captures real milestones in the engineering and campus journey:
 | Polaroid Asset | Captured Milestone | Context & Story |
 | :---: | :--- | :--- |
 | `photo1-notelense.jpg` | **NoteLense AI Presentation** | Team presentation demonstrating Gemini-powered study assistant |
-| `photo2-sih.jpg` | **Smart India Hackathon 2025** | Pitching Sentinel AI system architecture on stage |
+| `photo2-sih.jpg` | **Smart India Hackathon 2026** | Pitching Sentinel AI system architecture on stage |
 | `photo3-profile.jpg` | **Mayur Profile** | Official portrait & creator bio shot |
 | `photo4-campus.jpg` | **Campus Moments** | Everyday life at SRMCEM Lucknow |
 | `photo5-stage.jpg` | **Stage Anchoring** | Hosting campus events & cultural gatherings with mic in hand |
