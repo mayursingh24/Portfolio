@@ -63,7 +63,7 @@ This portfolio combines:
 | **Institution** | Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow |
 | **Academic Standing** | CGPA 8+ (Batch 2025 – 2029) |
 | **Leadership Roles** | 🎓 Google Student Ambassador<br/>⚡ Coordinator @ AlgoZenith, SRMCEM |
-| **Hackathon Honors** | 🏆 **Top Qualifier** — Smart India Hackathon (SIH) Internal Rounds<br/>🥇 ** ** (MyDukaan24) |
+| **Hackathon Honors** | 🏆 **Top Qualifier** — Smart India Hackathon (SIH) Internal Rounds<br/> |
 | **Core Technical Stack** | Python, Flask, Django, MySQL, C, Data Science & ML Foundations |
 
 ---
