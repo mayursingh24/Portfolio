@@ -63,7 +63,7 @@ This portfolio combines:
 | **Institution** | Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow |
 | **Academic Standing** | CGPA 8+ (Batch 2025 – 2029) |
 | **Leadership Roles** | 🎓 Google Student Ambassador<br/>⚡ Coordinator @ AlgoZenith, SRMCEM |
-| **Hackathon Honors** | 🏆 **Top 1 Winner** — Smart India Hackathon (SIH) Internal Rounds<br/>🥇 **Flowzint Hackathon Winner** (MyDukaan24) |
+| **Hackathon Honors** | 🏆 **Top 1 Winner** — Smart India Hackathon (SIH) Internal Rounds<br/>🥇 ** Hackathon Winner** (MyDukaan24) |
 | **Core Technical Stack** | Python, Flask, Django, MySQL, C, Data Science & ML Foundations |
 
 ---
@@ -155,7 +155,7 @@ Mayur-Portfolio/
 - **Source**: [github.com/mayursingh24/NOTELENSE-AI](https://github.com/mayursingh24/NOTELENSE-AI)
 
 ### 2. MyDukaan
-> *Smart Digital OS for Local Indian Retailers — 🏆 Flowzint Hackathon Winner*
+> *Smart Digital OS for Local Indian Retailers *
 - **Stack**: Python, Flask, MySQL, Analytics Engine
 - **Summary**: Modern management suite providing Indian shopkeepers with automated billing, inventory forecasting, customer ledger management, and financial summaries.
 - **Source**: [github.com/mayursingh24/MyDukaan](https://github.com/mayursingh24/MyDukaan)
