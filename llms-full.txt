@@ -1,0 +1,92 @@
+# Mayur Singh — Full Portfolio & Profile Reference
+
+> B.Tech Artificial Intelligence & Machine Learning student at Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow (Batch 2025–2029), Python/Flask/Django backend developer, Google Student Ambassador, and Coordinator at AlgoZenith SRMCEM.
+
+Canonical URL: https://mayursingh.xyz/
+Mirror URL: https://aboutmayur.netlify.app/
+Location: Lucknow, India
+
+---
+
+## Biography
+
+Mayur Singh is a second-year B.Tech student specializing in Artificial Intelligence & Machine Learning at SRMCEM, Lucknow (2025–2029) with an 8+ CGPA. He builds practical web applications and backend tools with Python, Flask, Django, and MySQL, alongside applied AI projects using Google Gemini and computer vision. On campus, he serves as a Google Student Ambassador and Coordinator at AlgoZenith, SRMCEM. His team ranked Top 1 in the Smart India Hackathon (SIH) internal rounds with Sentinel AI.
+
+---
+
+## Education & Academic Roadmap
+
+- **2025**: Joined SRMCEM, Lucknow for B.Tech in Artificial Intelligence & Machine Learning; completed Semester 1 with an 8+ CGPA.
+- **2025**: Built foundation in C programming (pointers, memory, structures, file handling).
+- **2026**: Built full-stack and AI web applications (NoteLense AI, MyDukaan, MediLens AI, Sentinel AI) using Python, Flask, and MySQL.
+- **Current (Second Year)**: Backend development with Django alongside Data Science and Machine Learning coursework.
+- **2027 (Planned)**: Machine Learning with NumPy, Pandas, and scikit-learn.
+- **2028 (Planned)**: Deep Learning, neural networks, production AI systems, research, and internships.
+- **2029 (Target)**: Graduate as an AI/ML Engineer.
+
+---
+
+## Projects
+
+### 1. NoteLense AI
+- **Category**: AI Web App
+- **Stack**: Python, Flask, Google Gemini API
+- **Description**: Turns study notes into concise summaries, short revision notes, and practice MCQs using the Google Gemini API.
+- **Repository**: https://github.com/mayursingh24/NOTELENSE-AI
+
+### 2. MyDukaan
+- **Category**: Web App
+- **Stack**: Python, Flask, MySQL, Billing, Inventory, Analytics
+- **Description**: Shop management web app for local Indian stores to handle billing, stock inventory, customer records, and sales tracking.
+- **Repository**: https://github.com/mayursingh24/MyDukaan
+
+### 3. MediLens AI
+- **Category**: Healthcare AI
+- **Stack**: Python, Flask, AI, Prescription Parsing
+- **Description**: Reads medical prescriptions and extracts medicine names, dosages, and schedule details using AI.
+- **Repository**: https://github.com/mayursingh24/MediLens-AI
+
+### 4. Sentinel AI
+- **Category**: AI / Network Analysis (SIH Internal Round Top 1)
+- **Stack**: Python, Graph Analytics, AI
+- **Description**: Criminal network graph analysis prototype built for Smart India Hackathon; ranked Top 1 in the SIH internal rounds.
+- **Repository**: https://github.com/Prashant07-jaiswal/SIH_Prototype_189
+
+---
+
+## Achievements & Leadership Roles
+
+- **Top 1 in SIH Internal Rounds (2026)** — Sentinel AI prototype
+- **Google Student Ambassador** — Campus Tech Representative
+- **Coordinator at AlgoZenith, SRMCEM** — Coding community and technical event coordination
+
+---
+
+## Technical Toolbox
+
+- **Languages**: Python, C, HTML, CSS, SQL
+- **Frameworks & Libraries**: Flask, Django
+- **Databases**: MySQL
+- **Domains**: Artificial Intelligence, Machine Learning, Data Science, Backend Web Development
+
+---
+
+## Photo Gallery
+
+Gallery Page: https://mayursingh.xyz/gallery/gallery.html
+
+- `https://mayursingh.xyz/gallery/images/photo1-notelense.jpg` — NoteLense AI Team presentation
+- `https://mayursingh.xyz/gallery/images/photo2-sih.jpg` — SIH 2026 Sentinel AI presentation
+- `https://mayursingh.xyz/gallery/images/photo3-profile.jpg` — Mayur Singh portrait
+- `https://mayursingh.xyz/gallery/images/photo4-campus.jpg` — Campus life at SRMCEM
+- `https://mayursingh.xyz/gallery/images/photo5-stage.jpg` — Stage anchoring at SRMCEM
+- `https://mayursingh.xyz/gallery/images/photo6-fest.jpg` — College fest night at SRMCEM
+
+---
+
+## Contact
+
+- **Email**: Mayur4singhhh@gmail.com
+- **GitHub**: https://github.com/mayursingh24
+- **LinkedIn**: https://www.linkedin.com/in/mayursingh24
+- **Instagram**: https://www.instagram.com/_mayur.x24

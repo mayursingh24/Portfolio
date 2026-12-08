@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mayursingh.xyz/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mayursingh.xyz/assets/images/og-image.png</image:loc>
+      <image:title>Mayur Singh — B.Tech AI &amp; ML Developer Portfolio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayursingh.xyz/gallery/images/photo1-notelense.jpg</image:loc>
+      <image:title>NoteLense AI Team Presentation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayursingh.xyz/gallery/images/photo2-sih.jpg</image:loc>
+      <image:title>SIH 2026 Sentinel AI Presentation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayursingh.xyz/gallery/images/photo3-profile.jpg</image:loc>
+      <image:title>Mayur Singh Portrait</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayursingh.xyz/gallery/images/photo4-campus.jpg</image:loc>
+      <image:title>Mayur Singh at SRMCEM Campus</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayursingh.xyz/gallery/images/photo5-stage.jpg</image:loc>
+      <image:title>Stage Anchoring at SRMCEM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayursingh.xyz/gallery/images/photo6-fest.jpg</image:loc>
+      <image:title>College Fest Night at SRMCEM</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mayursingh.xyz/gallery/gallery.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

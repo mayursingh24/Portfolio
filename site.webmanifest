@@ -1,0 +1,24 @@
+{
+  "name": "Mayur Singh — Portfolio",
+  "short_name": "Mayur Singh",
+  "description": "B.Tech AI & ML student at SRMCEM Lucknow. Python, Flask, and Django developer.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#bae6fd",
+  "theme_color": "#7dd3fc",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

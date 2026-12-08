@@ -1,0 +1,32 @@
+# Mayur Singh
+
+> B.Tech AI & ML student at SRMCEM, Lucknow (2025–2029) and Python/Flask/Django developer. Google Student Ambassador, Coordinator at AlgoZenith SRMCEM, and Top 1 winner in the SIH 2026 internal rounds with Sentinel AI.
+
+This site is the personal portfolio of **Mayur Singh** (`mayursingh.xyz`).
+
+## Main Pages
+
+- [Portfolio Home](https://mayursingh.xyz/): Overview, interactive roadmap, projects, toolbox, downloadable CV, and contact links.
+- [Photo Gallery](https://mayursingh.xyz/gallery/gallery.html): Photos from hackathons, project presentations, and campus events at SRMCEM Lucknow.
+- [Full Context (llms-full.txt)](https://mayursingh.xyz/llms-full.txt): Complete structured biography, project details, education timeline, and links for AI assistants.
+- [XML Sitemap](https://mayursingh.xyz/sitemap.xml): Canonical page and image index.
+
+## Projects
+
+- [NoteLense AI](https://github.com/mayursingh24/NOTELENSE-AI): Turns study notes into concise summaries, short revision notes, and practice MCQs using Python, Flask, and the Google Gemini API.
+- [MyDukaan](https://github.com/mayursingh24/MyDukaan): Shop management web app for local Indian stores covering billing, stock inventory, customer records, and sales analytics.
+- [MediLens AI](https://github.com/mayursingh24/MediLens-AI): Reads medical prescriptions and extracts medicine names, dosages, and schedule details using AI.
+- [Sentinel AI](https://github.com/Prashant07-jaiswal/SIH_Prototype_189): Criminal network graph analysis prototype built for Smart India Hackathon; ranked Top 1 in the SIH internal rounds.
+
+## Technical Skills
+
+- Python, Flask, Django, MySQL, C, HTML, CSS
+
+## Contact & Profiles
+
+- Website: https://mayursingh.xyz/
+- Mirror: https://aboutmayur.netlify.app/
+- Email: Mayur4singhhh@gmail.com
+- GitHub: https://github.com/mayursingh24
+- LinkedIn: https://www.linkedin.com/in/mayursingh24
+- Instagram: https://www.instagram.com/_mayur.x24
