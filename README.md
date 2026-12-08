@@ -63,7 +63,7 @@ This portfolio combines:
 | **Institution** | Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow |
 | **Academic Standing** | CGPA 8+ (Batch 2025 – 2029) |
 | **Leadership Roles** | 🎓 Google Student Ambassador<br/>⚡ Coordinator @ AlgoZenith, SRMCEM |
-| **Hackathon Honors** | 🏆 **Top Qualifier** — Smart India Hackathon (SIH) Internal Rounds<br/> |
+| **Hackathon Honors** | 🏆 **Top Qualifier** — Smart India Hackathon (SIH) Internal Rounds (2026) |
 | **Core Technical Stack** | Python, Flask, Django, MySQL, C, Data Science & ML Foundations |
 
 ---
@@ -149,27 +149,27 @@ Mayur-Portfolio/
 ## Chapter 5: Flagship Projects & Innovations
 
 ### 1. NoteLense AI
-> *AI-Driven Study Material & Notes Synthesis Engine*
+> *Notes & Study Material Analyzer using Google Gemini*
 - **Stack**: Python, Flask, Google Gemini AI API, HTML5/CSS3
-- **Summary**: Transforms raw lecture notes and unstructured text into concise executive summaries, flash notes, and revision MCQs.
+- **Summary**: Converts raw lecture notes into concise summaries, short revision notes, and practice MCQs.
 - **Source**: [github.com/mayursingh24/NOTELENSE-AI](https://github.com/mayursingh24/NOTELENSE-AI)
 
 ### 2. MyDukaan
-> *Smart Digital OS for Local Indian Retailers *
+> *Shop Management Web App for Local Indian Retailers*
 - **Stack**: Python, Flask, MySQL, Analytics Engine
-- **Summary**: Modern management suite providing Indian shopkeepers with automated billing, inventory forecasting, customer ledger management, and financial summaries.
+- **Summary**: Management dashboard for local shopkeepers covering automated billing, stock inventory, customer records, and sales tracking.
 - **Source**: [github.com/mayursingh24/MyDukaan](https://github.com/mayursingh24/MyDukaan)
 
 ### 3. MediLens AI
-> *Intelligent Healthcare Prescription & Medication Assistant*
+> *Medical Prescription Reader & Dosage Extractor*
 - **Stack**: Python, Computer Vision, Gemini AI, Flask
-- **Summary**: Parses handwritten medical prescriptions, extracts medication schedules, identifies safety warnings, and outputs structured dosage alerts.
+- **Summary**: Reads medical prescriptions and extracts medicine names, dosages, and schedule details using AI.
 - **Source**: [github.com/mayursingh24/MediLens-AI](https://github.com/mayursingh24/MediLens-AI)
 
 ### 4. Sentinel AI
-> *Criminal Network Link Analysis & Intelligence System — 🏆 SIH Internal Top 1*
+> *Criminal Network Graph Analysis Prototype — 🏆 SIH Internal Top 1*
 - **Stack**: Python, NetworkX, Graph Analytics, Flask
-- **Summary**: Prototype developed for Smart India Hackathon enabling investigative bodies to visualize, trace, and analyze high-density criminal communication graphs.
+- **Summary**: Prototype developed for Smart India Hackathon enabling investigators to visualize and analyze criminal communication graphs.
 - **Source**: [github.com/Prashant07-jaiswal/SIH_Prototype_189](https://github.com/Prashant07-jaiswal/SIH_Prototype_189)
 
 ---
@@ -182,10 +182,10 @@ The portfolio captures real milestones in the engineering and campus journey:
 | :---: | :--- | :--- |
 | `photo1-notelense.jpg` | **NoteLense AI Presentation** | Team presentation demonstrating Gemini-powered study assistant |
 | `photo2-sih.jpg` | **Smart India Hackathon 2026** | Pitching Sentinel AI system architecture on stage |
-| `photo3-profile.jpg` | **Mayur Profile** | Official portrait & creator bio shot |
+| `photo3-profile.jpg` | **Mayur Singh** | Official portrait & creator bio shot |
 | `photo4-campus.jpg` | **Campus Moments** | Everyday life at SRMCEM Lucknow |
 | `photo5-stage.jpg` | **Stage Anchoring** | Hosting campus events & cultural gatherings with mic in hand |
-| `photo6-fest.jpg` | **Fest Nights** | Evening lights, music fests, and coordinator duties |
+| `photo6-fest.jpg` | **College Fest Night** | Evening lights, music fests, and coordinator duties |
 
 ---
 
@@ -293,5 +293,5 @@ Have a project idea, hackathon collaboration, or internship opportunity?
 ---
 
 <p align="center">
-  <sub>Handcrafted with ❤️, curiosity, and endless cups of chai by <b>Mayur Singh</b> © 2026</sub>
+  <sub>Built by <b>Mayur Singh</b> © 2026</sub>
 </p>

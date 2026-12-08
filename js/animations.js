@@ -5,7 +5,7 @@
   function sc(){var m=root.scrollHeight-root.clientHeight,t=root.scrollTop;pg.style.transform="scaleX("+(m>0?t/m:0)+")";up.hidden=t<600}
   addEventListener("scroll",sc,{passive:true});sc();
   up.addEventListener("click",function(){scrollTo({top:0,behavior:rm?"auto":"smooth"})});
-  var tw=document.getElementById("tw"),tl=document.getElementById("tl"),pairs=[["Exploring","Artificial Intelligence"],["Currently","Learning Data Science"],["Building","Python Applications"],["Working With","Python | Django | Flask"],["Passionate About","Intelligent Systems"],["Future Goal","AI/ML Engineer"],["Location","Lucknow, India"]],wi=0,ci=0,del=false;
+  var tw=document.getElementById("tw"),tl=document.getElementById("tl"),pairs=[["Exploring","Artificial Intelligence"],["Currently","Learning Data Science"],["Building","Python & Flask Apps"],["Working With","Python | Django | Flask"],["Studying","B.Tech AI & ML"],["Future Goal","AI/ML Engineer"],["Based In","Lucknow, India"]],wi=0,ci=0,del=false;
   if(!rm){(function t(){var q=pairs[wi];tl.textContent=q[0];ci+=del?-1:1;tw.textContent=q[1].slice(0,ci);var d=del?35:80;
     if(!del&&ci===q[1].length){d=1500;del=true}else if(del&&ci===0){del=false;wi=(wi+1)%pairs.length;d=250}setTimeout(t,d)})()}
   if("IntersectionObserver" in window&&!rm){
@@ -39,7 +39,7 @@
 
 (function(){
   var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,it=document.getElementById("intro");
-  var q=["Hi! 👋","Need a Flask backend?","Tap me! 💥","Python is my jam 🐍","Let’s build something!","Chai first ☕"],qi=0,bb=document.getElementById("avbub");
+  var q=["Hi! 👋","Need a Flask backend?","Click me! 💥","Python & Django dev 🐍","Working on ML","Chai break ☕"],qi=0,bb=document.getElementById("avbub");
   if(!rm)setInterval(function(){qi=(qi+1)%q.length;bb.textContent=q[qi]},2800);
   var wins=document.querySelector(".wins");
   if(wins&&!rm&&"IntersectionObserver" in window){var wo=new IntersectionObserver(function(es){if(es[0].isIntersecting){wo.disconnect();setTimeout(function(){burst(wins)},400)}},{threshold:.6});wo.observe(wins)}

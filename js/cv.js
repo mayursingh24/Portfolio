@@ -7,15 +7,15 @@
     d.setFontSize(9.5);d.text("Mayur4singhhh@gmail.com  |  github.com/mayursingh24  |  linkedin.com/in/mayursingh24",M,34);y=52;
     function H(t){d.setFont("helvetica","bold");d.setFontSize(13);d.setTextColor(27,27,47);d.text(t,M,y);d.setDrawColor(255,107,157);d.setLineWidth(1);d.line(M,y+1.8,M+d.getTextWidth(t),y+1.8);y+=8}
     function P(t,b){d.setFont("helvetica",b?"bold":"normal");d.setFontSize(10.5);d.setTextColor(40,40,60);var l=d.splitTextToSize(t,W-2*M);d.text(l,M,y);y+=l.length*5+(b?.5:2)}
-    H("About");P("B.Tech student specializing in Artificial Intelligence & Machine Learning, passionate about AI, Data Science and software development. I enjoy building practical, user-friendly applications with Python, Flask, Django and MySQL, and my goal is to become an AI/ML Engineer.");y+=2;
+    H("About");P("B.Tech student specializing in Artificial Intelligence & Machine Learning at SRMCEM, Lucknow. I build web applications and backend tools with Python, Flask, Django and MySQL, alongside applied AI projects.");y+=2;
     H("Education");P("B.Tech, Artificial Intelligence & Machine Learning",1);P("Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow | 2025 - 2029 | Current CGPA: 8+");y+=2;
     H("Skills");P("Python, Flask, Django, MySQL, C, HTML, CSS");y+=2;
     H("Projects");
-    P("NoteLense AI",1);P("Gemini-powered notes analyzer that turns study notes into summaries, short notes and MCQs. github.com/mayursingh24/NOTELENSE-AI");
-    P("MyDukaan",1);P("Smart business platform for local shops in India: billing, inventory, analytics and customers. Flowzint Hackathon winner. github.com/mayursingh24/MyDukaan");
-    P("MediLens AI",1);P("AI-powered prescription analysis and medication intelligence platform. github.com/mayursingh24/MediLens-AI");
-    P("Sentinel AI",1);P("AI-powered criminal network analysis and intelligence system, built as an SIH prototype. Top 1 in SIH internal rounds. github.com/Prashant07-jaiswal/SIH_Prototype_189");y+=2;
-    H("Achievements & Roles");P("- Top 1 Winner, SIH Internal Rounds");P("- Flowzint Hackathon Winner (MyDukaan24)");P("- Google Student Ambassador");P("- Coordinator at AlgoZenith, SRMCEM");
+    P("NoteLense AI",1);P("Notes analyzer built with Google Gemini that converts study notes into summaries, short notes, and MCQs. github.com/mayursingh24/NOTELENSE-AI");
+    P("MyDukaan",1);P("Shop management web app for local Indian stores covering billing, stock inventory, customer records, and sales tracking. github.com/mayursingh24/MyDukaan");
+    P("MediLens AI",1);P("Prescription reader that extracts medicine names, dosages, and schedule details using AI. github.com/mayursingh24/MediLens-AI");
+    P("Sentinel AI",1);P("Criminal network graph analysis prototype built for Smart India Hackathon; ranked Top 1 in SIH internal rounds. github.com/Prashant07-jaiswal/SIH_Prototype_189");y+=2;
+    H("Achievements & Roles");P("- Top 1 Winner, SIH Internal Rounds (2026)");P("- Google Student Ambassador");P("- Coordinator at AlgoZenith, SRMCEM");
     return d.output("arraybuffer")}
   var note=document.getElementById("cvnote");
   document.getElementById("cvbtn").addEventListener("click",async function(){note.textContent="";
