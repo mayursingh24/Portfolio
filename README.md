@@ -64,7 +64,7 @@ This portfolio combines:
 | **Academic Standing** | CGPA 8+ (Batch 2025 – 2029) |
 | **Leadership Roles** | 🎓 Google Student Ambassador<br/>⚡ Coordinator @ AlgoZenith, SRMCEM |
 | **Hackathon Honors** | 🏆 **Top Qualifier** — Smart India Hackathon (SIH) Internal Rounds (2026) |
-| **Core Technical Stack** | Python, Flask, Django, MySQL, C, Data Science & ML Foundations |
+| **Core Technical Stack** | Python, Flask, MySQL, C, Data Science & ML Foundations |
 
 ---
 
@@ -97,7 +97,7 @@ This portfolio combines:
 
 ### 2. Kinetic Hero Universe
 - Multi-string dynamic typewriter cycling through core passions and ongoing quests.
-- Interactive planetary orbit rings rotating key technologies (Python, Flask, Django, MySQL) around a comic avatar.
+- Interactive planetary orbit rings rotating key technologies (Python, Flask, AI/ML, MySQL) around a comic avatar.
 - Click-activated sparkle bursts and floating background clouds.
 
 ### 3. Timeline Highway (`animations.js`)

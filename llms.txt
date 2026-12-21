@@ -1,6 +1,6 @@
 # Mayur Singh
 
-> B.Tech AI & ML student at SRMCEM, Lucknow (2025–2029) and Python/Flask/Django developer. Google Student Ambassador, Coordinator at AlgoZenith SRMCEM, and Top 1 winner in the SIH 2026 internal rounds with Sentinel AI.
+> B.Tech AI & ML student at SRMCEM, Lucknow (2025–2029), AI/ML Intern at Akiyam Solutions, and Python/Flask developer. Google Student Ambassador, Coordinator at AlgoZenith SRMCEM, and Top 1 winner in the SIH 2026 internal rounds with Sentinel AI.
 
 This site is the personal portfolio of **Mayur Singh** (`mayursingh.xyz`).
 
@@ -20,7 +20,7 @@ This site is the personal portfolio of **Mayur Singh** (`mayursingh.xyz`).
 
 ## Technical Skills
 
-- Python, Flask, Django, MySQL, C, HTML, CSS
+- Python, Flask, MySQL, C, HTML, CSS
 
 ## Contact & Profiles
 

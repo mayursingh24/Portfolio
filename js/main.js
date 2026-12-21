@@ -38,11 +38,6 @@
   document.addEventListener("mouseover",function(e){var t=e.target;if(!t.closest||!t.closest(".card,.polaroid,.step .pop"))return;
     var n=performance.now();if(n-last>350){last=n;S.boing()}});
   var cs=document.querySelectorAll("b[data-n]");cs.forEach(function(b){new MutationObserver(function(){}).observe(b,{childList:true})});
-  if(!rm&&matchMedia("(pointer:fine)").matches){var lt=0,em=["✨","⭐","💫"];
-    addEventListener("pointermove",function(e){var n=performance.now();if(n-lt<70)return;lt=n;
-      var s=document.createElement("span");s.textContent=em[Math.floor(Math.random()*3)];
-      s.style.cssText="position:fixed;z-index:60;pointer-events:none;font-size:1rem;left:"+e.clientX+"px;top:"+e.clientY+"px";
-      document.body.appendChild(s);s.animate([{transform:"translate(0,0) scale(1)",opacity:1},{transform:"translate("+(Math.random()*40-20)+"px,40px) rotate(180deg) scale(.3)",opacity:0}],{duration:700}).onfinish=function(){s.remove()}})}
 
   /* Gallery Lightbox */
   var lb=document.getElementById("lightbox");

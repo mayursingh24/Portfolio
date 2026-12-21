@@ -1,6 +1,6 @@
 # Mayur Singh — Full Portfolio & Profile Reference
 
-> B.Tech Artificial Intelligence & Machine Learning student at Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow (Batch 2025–2029), Python/Flask/Django backend developer, Google Student Ambassador, and Coordinator at AlgoZenith SRMCEM.
+> B.Tech Artificial Intelligence & Machine Learning student at Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow (Batch 2025–2029), AI/ML Intern at Akiyam Solutions, Python/Flask backend developer, Google Student Ambassador, and Coordinator at AlgoZenith SRMCEM.
 
 Canonical URL: https://mayursingh.xyz/
 Mirror URL: https://aboutmayur.netlify.app/
@@ -10,7 +10,7 @@ Location: Lucknow, India
 
 ## Biography
 
-Mayur Singh is a second-year B.Tech student specializing in Artificial Intelligence & Machine Learning at SRMCEM, Lucknow (2025–2029) with an 8+ CGPA. He builds practical web applications and backend tools with Python, Flask, Django, and MySQL, alongside applied AI projects using Google Gemini and computer vision. On campus, he serves as a Google Student Ambassador and Coordinator at AlgoZenith, SRMCEM. His team ranked Top 1 in the Smart India Hackathon (SIH) internal rounds with Sentinel AI.
+Mayur Singh is a second-year B.Tech student specializing in Artificial Intelligence & Machine Learning at SRMCEM, Lucknow (2025–2029) with an 8+ CGPA, and an AI/ML Intern at Akiyam Solutions. He builds practical web applications and backend tools with Python, Flask, and MySQL, alongside applied AI projects using Google Gemini and computer vision. On campus, he serves as a Google Student Ambassador and Coordinator at AlgoZenith, SRMCEM. His team ranked Top 1 in the Smart India Hackathon (SIH) internal rounds with Sentinel AI.
 
 ---
 
@@ -19,7 +19,7 @@ Mayur Singh is a second-year B.Tech student specializing in Artificial Intellige
 - **2025**: Joined SRMCEM, Lucknow for B.Tech in Artificial Intelligence & Machine Learning; completed Semester 1 with an 8+ CGPA.
 - **2025**: Built foundation in C programming (pointers, memory, structures, file handling).
 - **2026**: Built full-stack and AI web applications (NoteLense AI, MyDukaan, MediLens AI, Sentinel AI) using Python, Flask, and MySQL.
-- **Current (Second Year)**: Backend development with Django alongside Data Science and Machine Learning coursework.
+- **Current (Second Year)**: AI/ML Intern at Akiyam Solutions; backend development with Python and Flask alongside Data Science and Machine Learning coursework.
 - **2027 (Planned)**: Machine Learning with NumPy, Pandas, and scikit-learn.
 - **2028 (Planned)**: Deep Learning, neural networks, production AI systems, research, and internships.
 - **2029 (Target)**: Graduate as an AI/ML Engineer.
@@ -54,8 +54,9 @@ Mayur Singh is a second-year B.Tech student specializing in Artificial Intellige
 
 ---
 
-## Achievements & Leadership Roles
+## Experience, Achievements & Leadership Roles
 
+- **AI/ML Intern at Akiyam Solutions** — Artificial Intelligence & Machine Learning internship
 - **Top 1 in SIH Internal Rounds (2026)** — Sentinel AI prototype
 - **Google Student Ambassador** — Campus Tech Representative
 - **Coordinator at AlgoZenith, SRMCEM** — Coding community and technical event coordination
@@ -65,7 +66,7 @@ Mayur Singh is a second-year B.Tech student specializing in Artificial Intellige
 ## Technical Toolbox
 
 - **Languages**: Python, C, HTML, CSS, SQL
-- **Frameworks & Libraries**: Flask, Django
+- **Frameworks & Libraries**: Flask
 - **Databases**: MySQL
 - **Domains**: Artificial Intelligence, Machine Learning, Data Science, Backend Web Development
 

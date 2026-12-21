@@ -5,7 +5,7 @@
   function sc(){var m=root.scrollHeight-root.clientHeight,t=root.scrollTop;pg.style.transform="scaleX("+(m>0?t/m:0)+")";up.hidden=t<600}
   addEventListener("scroll",sc,{passive:true});sc();
   up.addEventListener("click",function(){scrollTo({top:0,behavior:rm?"auto":"smooth"})});
-  var tw=document.getElementById("tw"),tl=document.getElementById("tl"),pairs=[["Exploring","Artificial Intelligence"],["Currently","Learning Data Science"],["Building","Python & Flask Apps"],["Working With","Python | Django | Flask"],["Studying","B.Tech AI & ML"],["Future Goal","AI/ML Engineer"],["Based In","Lucknow, India"]],wi=0,ci=0,del=false;
+  var tw=document.getElementById("tw"),tl=document.getElementById("tl"),pairs=[["AI/ML Intern","Akiyam Solutions"],["Exploring","Artificial Intelligence"],["Currently","Learning Data Science"],["Building","Python & Flask Apps"],["Studying","B.Tech AI & ML"],["Future Goal","AI/ML Engineer"],["Based In","Lucknow, India"]],wi=0,ci=0,del=false;
   if(!rm){(function t(){var q=pairs[wi];tl.textContent=q[0];ci+=del?-1:1;tw.textContent=q[1].slice(0,ci);var d=del?35:80;
     if(!del&&ci===q[1].length){d=1500;del=true}else if(del&&ci===0){del=false;wi=(wi+1)%pairs.length;d=250}setTimeout(t,d)})()}
   if("IntersectionObserver" in window&&!rm){
@@ -39,12 +39,6 @@
 
 (function(){
   var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,it=document.getElementById("intro");
-  var q=["Hi! 👋","Need a Flask backend?","Click me! 💥","Python & Django dev 🐍","Working on ML","Chai break ☕"],qi=0,bb=document.getElementById("avbub");
+  var q=["Hi! 👋","Need a Flask backend?","Click me! 💥","AI/ML Intern @ Akiyam 💼","Working on ML","Chai break ☕"],qi=0,bb=document.getElementById("avbub");
   if(!rm)setInterval(function(){qi=(qi+1)%q.length;bb.textContent=q[qi]},2800);
-  var wins=document.querySelector(".wins");
-  if(wins&&!rm&&"IntersectionObserver" in window){var wo=new IntersectionObserver(function(es){if(es[0].isIntersecting){wo.disconnect();setTimeout(function(){burst(wins)},400)}},{threshold:.6});wo.observe(wins)}
-  function burst(el){var r=el.getBoundingClientRect(),em=["🎉","⭐","🏆","✨","🎊"];
-    for(var i=0;i<14;i++){var x=document.createElement("span");x.textContent=em[i%5];
-      x.style.cssText="position:fixed;z-index:60;pointer-events:none;font-size:1.6rem;left:"+(r.left+Math.random()*r.width)+"px;top:"+(r.top+10)+"px";document.body.appendChild(x);
-      x.animate([{transform:"translate(0,0) rotate(0)",opacity:1},{transform:"translate("+(Math.random()*120-60)+"px,"+(160+Math.random()*120)+"px) rotate("+(Math.random()*540)+"deg)",opacity:0}],{duration:1300+Math.random()*600,easing:"cubic-bezier(.2,.6,.4,1)"}).onfinish=(function(n){return function(){n.remove()}})(x)}}
 })();
